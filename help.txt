@@ -1,0 +1,7 @@
+run the following:
+
+    bash build.bash
+
+then:
+
+    ./a.out
